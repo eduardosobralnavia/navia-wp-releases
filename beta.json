@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "channel": "beta",
-  "released": "2026-11-19",
-  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-automation-suite-1.0.2.zip",
-  "sha256": "a71bcb19b2d48079b0c42bd51b6f20626b15b020c6a48ea286f5d6ef57a3bc16",
+  "released": "2026-12-14",
+  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-automation-suite-1.0.3.zip",
+  "sha256": "1dcf06c841f5f878ab3f5bc86591a035ecaf7bfb795517eeb744283c76318f65",
   "requires": "6.5",
   "requires_php": "8.1",
-  "tested": "7.1",
-  "changelog": "Version 1.0.2."
+  "tested": "7.2",
+  "changelog": "Version 1.0.3."
 }

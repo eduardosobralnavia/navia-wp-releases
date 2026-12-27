@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7.1",
+  "version": "1.0.7.2",
   "channel": "beta",
-  "released": "2026-12-26",
-  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-automation-suite-1.0.7.1.zip",
-  "sha256": "f5da8cea20af1da8b27a17d345e0ff1b044e88f93bd1e38eeb1cba02ffb81f21",
+  "released": "2026-12-27",
+  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-automation-suite-1.0.7.2.zip",
+  "sha256": "48b80d8fdd34b903e759dfea1b3984b7916e83cd37832ebdb8a3e13075133f3e",
   "requires": "6.9",
   "requires_php": "8.1",
   "tested": "7.2",
-  "changelog": "Version 1.0.7.1: Everything through the connector; Languages; Pages; Stack; Corrections."
+  "changelog": "Version 1.0.7.2: Ready for other Navia plugins; Languages; Speed and checks."
 }

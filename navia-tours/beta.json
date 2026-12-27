@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "channel": "beta",
   "released": "2026-12-27",
-  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-tours-0.2.1.zip",
-  "sha256": "a2e5cfa9830086f645d36ef71ef17c644b709c948451fdb9d085f0cc91585690",
+  "package": "https://raw.githubusercontent.com/eduardosobralnavia/navia-wp-releases/main/zips/navia-tours-0.3.0.zip",
+  "sha256": "b951274dd6c9b76e02e4e5208d538ec678fe67a8ac089a3d4ca3c36578678383",
   "requires": "6.9",
   "requires_php": "8.1",
   "tested": "7.2",
-  "changelog": "Version 0.2.1."
+  "changelog": "Version 0.3.0."
 }
